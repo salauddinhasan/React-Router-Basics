@@ -1,15 +1,17 @@
-  
-import './App.css'
+import { Outlet } from "react-router";
+import "./App.css";
+import Navbar from "./component/Navbar";
 
 function App() {
-   
-
   return (
-    <div>
-      <h1 className='text-5xl font-semibold text-center'>hello dev</h1>
-      <button className='btn'>sign in</button>
-    </div>
-  )
+    <>
+      <Navbar />
+       
+       <main >
+        <Outlet/>
+       </main>
+    </>
+  );
 }
 
-export default App
+export default App;
